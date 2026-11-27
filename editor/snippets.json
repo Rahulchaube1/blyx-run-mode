@@ -1,0 +1,12 @@
+{
+  "run_mode": {
+    "prefix": "run_mode",
+    "body": "run_mode(${1:items})",
+    "description": "Run Mode \u00b7 Return the most frequent value in a sorted nonempty vector, choosing the smallest value on ties. Empty input returns zero."
+  },
+  "Import run_mode": {
+    "prefix": "use_run_mode",
+    "body": "use vendor::run_mode::run_mode;",
+    "description": "Import the installed Run Mode module"
+  }
+}
