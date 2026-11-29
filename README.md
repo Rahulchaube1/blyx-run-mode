@@ -6,6 +6,9 @@ Return the most frequent value in a sorted nonempty vector, choosing the smalles
 
 Sequence and table processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-run-mode](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-run-mode.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-run-mode)
+
 ## Function
 
 ```blyx
